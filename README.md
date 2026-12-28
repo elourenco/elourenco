@@ -11,7 +11,7 @@
 
 I design AI systems and the products around them: agents, web, mobile and the backend that connects it all. My open source work is about making AI agents plan, build and prove what they deliver, with a person approving what matters.
 
-Currently at IXC Soft, building a React Native app for connected devices. Based in Florianópolis, Brazil.
+CTO at Dona Events and currently building a React Native app for connected devices at IXC Soft. Based in Florianópolis, Brazil.
 
 **[Portfolio](https://eduardolourenco.dev/en)** · **[Medium](https://medium.com/@elourenco)** · **[LinkedIn](https://www.linkedin.com/in/dudulourenco)** · **[Email](mailto:elourenco@outlook.com)**
 
@@ -57,7 +57,8 @@ Practical articles on engineering with AI agents, in Portuguese.
 
 ## Education
 
-**Postgraduate degree in Software Architecture and AI Solutions**, XP Educação (2025–2026)
+**Postgraduate degree in Software Architecture and AI Solutions**, XP Educação (2025–2026)<br>
+**Bachelor's degree in Information Systems**, Estácio (2002–2006)
 
 <details>
 <summary><b>Certificates</b></summary>
