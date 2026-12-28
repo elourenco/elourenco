@@ -55,8 +55,12 @@ Practical articles on engineering with AI agents, in Portuguese.
 
 </details>
 
+## Education
+
+**Postgraduate degree in Software Architecture and AI Solutions**, XP Educação (2025–2026)
+
 <details>
-<summary><b>Education and certificates</b></summary>
+<summary><b>Certificates</b></summary>
 
 - AI Solutions Architect Expert, XP Educação (2026)
 - Prompt Engineering, Vanderbilt University (2026)
